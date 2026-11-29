@@ -270,6 +270,34 @@ const quizMeta = {
             "level": "3ème",
             "chapter": "Chapitre non identifié"
         },
+        "53101": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53102": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53201": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53301": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53302": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53401": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
+        "53501": {
+            "level": "5ème",
+            "chapter": "Nombres rationnels"
+        },
         "301111": {
             "level": "3ème",
             "chapter": "Nombres et calculs (Relatifs, fractions, racine carrée, puissances)"
@@ -809,6 +837,13 @@ const quizMeta = {
         "38213": 10,
         "38311": 10,
         "38321": 10,
+        "53101": 10,
+        "53102": 10,
+        "53201": 10,
+        "53301": 10,
+        "53302": 10,
+        "53401": 10,
+        "53501": 10,
         "301111": 10,
         "301211": 11,
         "301311": 10,
@@ -930,6 +965,13 @@ const quizMeta = {
     },
 
     titles: {
+        "53101": "Rappels sur les fractions",
+        "53102": "Décomposer une fraction",
+        "53201": "Fractions égales et simplification",
+        "53301": "Fractions de dénominateurs quelconques",
+        "53302": "Encadrer une fraction par deux entiers consécutifs",
+        "53401": "Fractions de dénominateurs quelconques",
+        "53501": "Résoudre des problèmes avec des fractions",
         "301111": "Rappels : Nombres relatifs",
         "301211": "Rappels : Fractions",
         "301311": "Racines carrées",
@@ -1048,6 +1090,6 @@ const quizMeta = {
 
     totalByLevel: {
         "3ème": 1310,
-        "5ème": 594
+        "5ème": 664
     }
 };
