@@ -19,7 +19,7 @@ var chapterData_5eme_3 = {
         eleve: "non",
         content: `
                             <div class="course-container">
-                                <!-- SECTION : OBJECTIFS -->
+                                <!-- SECTION : OBJECTIFS (masquée sur le site : retirer les marques de commentaire pour l'afficher)
                                 <section class="course-section">
                                     <p><strong>Objectifs :</strong></p>
                                     <ul>
@@ -32,6 +32,7 @@ var chapterData_5eme_3 = {
                                         <li>Je sais résoudre des problèmes avec des additions et soustractions de fractions</li>
                                     </ul>
                                 </section>
+                                -->
 
                                 <!-- SECTION : RAPPELS -->
                                 <section class="course-section">
@@ -75,18 +76,27 @@ var chapterData_5eme_3 = {
                                         <p>On ne change pas la valeur d'une fraction si on multiplie (ou si on divise) son numérateur <strong>et</strong> son dénominateur par un même nombre non nul.</p>
                                         <blockquote>$\\frac{a}{b} = \\frac{a \\times k}{b \\times k}$</blockquote>
                                     </div>
-                                    <p><strong>Exemple :</strong> pour reconnaître les fractions égales à $\\frac{6}{14}$ parmi $\\frac{28}{6}$ ; $\\frac{3}{7}$ ; $\\frac{140}{60}$ ; $\\frac{7}{15}$ ; $\\frac{24}{56}$ :</p>
+                                    <p><strong>Exemple :</strong> avec la fraction $\\frac{2}{4}$ :</p>
                                     <div class="calculation-container">
                                         <div class="calculation-block">
-                                            <p>$\\frac{6}{14} = \\frac{6 \\div 2}{14 \\div 2} = \\frac{3}{7}$</p>
-                                            <p>donc $\\frac{3}{7}$ est bien égale à $\\frac{6}{14}$</p>
+                                            <p>$\\frac{2}{4} = \\frac{2 \\div 2}{4 \\div 2} = \\frac{1}{2}$</p>
+                                            <p>en divisant par $2$ on obtient $\\frac{1}{2}$, donc $\\frac{1}{2}$ est égale à $\\frac{2}{4}$</p>
                                         </div>
                                         <div class="calculation-block">
-                                            <p>$\\frac{6}{14} = \\frac{6 \\times 4}{14 \\times 4} = \\frac{24}{56}$</p>
-                                            <p>donc $\\frac{24}{56}$ est bien égale à $\\frac{6}{14}$</p>
+                                            <p>$\\frac{2}{4} = \\frac{2 \\times 2}{4 \\times 2} = \\frac{4}{8}$</p>
+                                            <p>en multipliant par $2$ on obtient $\\frac{4}{8}$, donc $\\frac{4}{8}$ est égale à $\\frac{2}{4}$</p>
+                                        </div>
+                                        <div class="calculation-block">
+                                            <p>$\\frac{2}{4} = \\frac{2 \\times 3}{4 \\times 3} = \\frac{6}{12}$</p>
+                                            <p>en multipliant par $3$ on obtient $\\frac{6}{12}$, donc $\\frac{6}{12}$ est égale à $\\frac{2}{4}$</p>
                                         </div>
                                     </div>
-                                    <p><strong>Simplifier</strong> une fraction, c'est trouver une fraction égale avec un numérateur et un dénominateur plus petits, en divisant les deux par un même diviseur commun.</p>
+                                    <p>Toutes ces fractions sont égales : $\\frac{1}{2} = \\frac{2}{4} = \\frac{4}{8} = \\frac{6}{12}$.</p>
+                                    <p>Elles représentent <strong>la même proportion</strong> (la moitié d'un tout). Cette proportion ne change pas quand on multiplie ou divise le numérateur et le dénominateur par un même nombre, car ils restent <strong>proportionnels</strong> : le numérateur est toujours la moitié du dénominateur.</p>
+                                    <p>Toutes ces fractions sont aussi égales au même nombre : $\\frac{1}{2} = \\frac{2}{4} = \\frac{4}{8} = \\frac{6}{12} = 0,5$.</p>
+                                    <div class="notion-box">
+                                        <p><strong>Simplifier</strong> une fraction, c'est trouver une fraction égale avec un numérateur et un dénominateur plus petits, en divisant les deux par un même diviseur commun.</p>
+                                    </div>
                                     <div class="method-box">
                                         <span class="method-badge">🚀 Méthode</span> Simplifier $\\frac{39}{12}$
                                         <ul>
