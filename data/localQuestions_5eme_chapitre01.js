@@ -430,104 +430,109 @@ const localQuestions_5eme_chapitre01 = {
 
     "501411": [
             {
-                quiz: { q: 'Léa range 95 bonbons dans des sachets de 6 bonbons chacun. Combien de sachets complets peut-elle remplir ?', a: '15' },
-                options: '15 ¤ 16 ¤ 5 ¤ 14',
-                explanation: '$95 = 6 \\times 15 + 5$. On peut donc remplir $15$ sachets complets (il restera $5$ bonbons).'
+                quiz: { q: 'Léa range 23 bonbons dans des sachets de 4 bonbons chacun. Combien de sachets complets peut-elle remplir ?', a: '5' },
+                options: '5 ¤ 6 ¤ 3 ¤ 4',
+                explanation: '$23 = 4 \\times 5 + 3$. On peut donc remplir $5$ sachets complets (il restera $3$ bonbons).'
             },
             {
-                quiz: { q: 'Un autocar peut transporter 9 personnes. On fait monter les 188 personnes d\'un groupe par autocars complets. Combien de personnes ne pourront pas monter dans un autocar complet ?', a: '8' },
-                options: '8 ¤ 9 ¤ 20 ¤ 1',
-                explanation: '$188 = 9 \\times 20 + 8$. Il restera $8$ personnes qui ne pourront pas remplir un autocar complet.'
+                quiz: { q: 'Un autocar peut transporter 8 personnes. On fait monter les 52 personnes d\'un groupe par autocars complets. Combien de personnes ne pourront pas monter dans un autocar complet ?', a: '4' },
+                options: '4 ¤ 8 ¤ 6 ¤ 7',
+                explanation: '$52 = 8 \\times 6 + 4$. Il restera $4$ personnes qui ne pourront pas remplir un autocar complet.'
             },
             {
-                quiz: { q: 'On veut répartir 250 élèves en groupes de 40 pour une sortie. Après avoir formé le plus de groupes complets possible, combien d\'élèves manque-t-il pour compléter un dernier groupe ?', a: '30' },
-                options: '30 ¤ 10 ¤ 6 ¤ 40',
-                explanation: '$250 = 40 \\times 6 + 10$ : il reste $10$ élèves. Il en manquerait $40 - 10 = 30$ pour former un $7^{\\text{e}}$ groupe complet.'
+                quiz: { q: 'On veut répartir 34 élèves en groupes de 5 pour une sortie. Après avoir formé le plus de groupes complets possible, combien d\'élèves manque-t-il pour compléter un dernier groupe ?', a: '1' },
+                options: '1 ¤ 4 ¤ 6 ¤ 5',
+                explanation: '$34 = 5 \\times 6 + 4$ : il reste $4$ élèves. Il en manquerait $5 - 4 = 1$ pour former un $7^{\\text{e}}$ groupe complet.'
             },
             {
-                quiz: { q: 'Quel est le reste de la division euclidienne de 73 par 5 ?', a: '3' },
-                options: '3 ¤ 14 ¤ 2 ¤ 4',
-                explanation: '$73 = 5 \\times 14 + 3$. Le reste est $3$ (on vérifie bien que $3 < 5$).'
+                quiz: { q: 'Quel est le reste de la division euclidienne de 47 par 6 ?', a: '5' },
+                options: '5 ¤ 7 ¤ 6 ¤ 4',
+                explanation: '$47 = 6 \\times 7 + 5$. Le reste est $5$ (on vérifie bien que $5 < 6$).'
             },
             {
-                quiz: { q: 'Un fleuriste dispose de 312 roses. Il souhaite former des bouquets de 25 roses. Combien de bouquets complets peut-il former ?', a: '12' },
-                options: '12 ¤ 13 ¤ 11 ¤ 25',
-                explanation: '$312 = 25 \\times 12 + 12$. Il peut former $12$ bouquets complets.'
+                quiz: { q: 'Un fleuriste dispose de 58 roses. Il souhaite former des bouquets de 7 roses. Combien de bouquets complets peut-il former ?', a: '8' },
+                options: '8 ¤ 9 ¤ 2 ¤ 7',
+                explanation: '$58 = 7 \\times 8 + 2$. Il peut former $8$ bouquets complets.'
             },
             {
-                quiz: { q: 'Quelle égalité correspond à la division euclidienne de 145 par 12 ?', a: '145 = 12 × 12 + 1' },
-                options: '145 = 12 × 12 + 1 ¤ 145 = 12 × 11 + 13 ¤ 145 = 12 × 13 - 11 ¤ 145 = 12 × 12 + 12',
-                explanation: 'Dans une division euclidienne, le reste doit toujours être <strong>strictement inférieur</strong> au diviseur. Seule $145 = 12 \\times 12 + 1$ respecte cette condition (le reste $1$ est bien inférieur à $12$).'
+                quiz: { q: 'Quelle égalité correspond à la division euclidienne de 38 par 9 ?', a: '38 = 9 × 4 + 2' },
+                options: '38 = 9 × 4 + 2 ¤ 38 = 9 × 3 + 11 ¤ 38 = 9 × 5 - 7 ¤ 38 = 9 × 2 + 20',
+                explanation: 'Dans une division euclidienne, le reste doit toujours être <strong>strictement inférieur</strong> au diviseur et l\'écriture doit être une <strong>somme</strong>. Seule $38 = 9 \\times 4 + 2$ respecte ces conditions (le reste $2$ est bien inférieur à $9$).'
             },
             {
-                quiz: { q: 'Un traiteur doit livrer 500 petits fours en boîtes de 60. Combien de boîtes complètes peut-il remplir ?', a: '8' },
-                options: '8 ¤ 9 ¤ 7 ¤ 20',
-                explanation: '$500 = 60 \\times 8 + 20$. Il peut remplir $8$ boîtes complètes.'
+                quiz: { q: 'Un traiteur doit livrer 43 petits fours en boîtes de 6. Combien de boîtes complètes peut-il remplir ?', a: '7' },
+                options: '7 ¤ 8 ¤ 1 ¤ 6',
+                explanation: '$43 = 6 \\times 7 + 1$. Il peut remplir $7$ boîtes complètes.'
             },
             {
-                quiz: { q: 'Un traiteur doit livrer 500 petits fours en boîtes de 60. Après avoir rempli le plus de boîtes complètes possible, combien de petits fours manque-t-il pour remplir une boîte supplémentaire ?', a: '40' },
-                options: '40 ¤ 20 ¤ 8 ¤ 60',
-                explanation: '$500 = 60 \\times 8 + 20$ : il reste $20$ petits fours. Il en manquerait $60 - 20 = 40$ pour remplir une boîte de plus.'
+                quiz: { q: 'Un traiteur doit livrer 43 petits fours en boîtes de 6. Après avoir rempli le plus de boîtes complètes possible, combien de petits fours manque-t-il pour remplir une boîte supplémentaire ?', a: '5' },
+                options: '5 ¤ 1 ¤ 7 ¤ 6',
+                explanation: '$43 = 6 \\times 7 + 1$ : il reste $1$ petit four. Il en manquerait $6 - 1 = 5$ pour remplir une boîte de plus.'
             },
             {
-                quiz: { q: 'Quel est le reste de la division euclidienne de 84 par 11 ?', a: '7' },
-                options: '7 ¤ 8 ¤ 4 ¤ 77',
-                explanation: '$84 = 11 \\times 7 + 7$. Le reste est $7$.'
+                quiz: { q: 'Quel est le reste de la division euclidienne de 71 par 8 ?', a: '7' },
+                options: '7 ¤ 8 ¤ 6 ¤ 1',
+                explanation: '$71 = 8 \\times 8 + 7$. Le reste est $7$.'
             },
             {
-                quiz: { q: 'Une usine conditionne 215 objets produits dans la journée en cartons de 18. Combien d\'objets ne rentrent pas dans un carton complet à la fin de la journée ?', a: '17' },
-                options: '17 ¤ 18 ¤ 11 ¤ 1',
-                explanation: '$215 = 18 \\times 11 + 17$. Il reste $17$ objets qui ne rentrent pas dans un carton complet.'
+                quiz: { q: 'Une usine conditionne 66 objets produits dans la journée en cartons de 9. Combien d\'objets ne rentrent pas dans un carton complet à la fin de la journée ?', a: '3' },
+                options: '3 ¤ 9 ¤ 7 ¤ 6',
+                explanation: '$66 = 9 \\times 7 + 3$. Il reste $3$ objets qui ne rentrent pas dans un carton complet.'
             },
             {
-                quiz: { q: 'Combien de fois le nombre 13 est-il contenu dans 99 ?', a: '7' },
-                options: '7 ¤ 8 ¤ 6 ¤ 13',
-                explanation: '$99 = 13 \\times 7 + 8$. Le nombre $13$ est contenu $7$ fois entières dans $99$.'
+                quiz: { q: 'Combien de fois le nombre 7 est-il contenu dans 53 ?', a: '7' },
+                options: '7 ¤ 8 ¤ 4 ¤ 6',
+                explanation: '$53 = 7 \\times 7 + 4$. Le nombre $7$ est contenu $7$ fois entières dans $53$.'
             },
             {
-                quiz: { q: 'Une année compte 365 jours. Combien de semaines complètes cette année compte-t-elle ?', a: '52' },
-                options: '52 ¤ 53 ¤ 51 ¤ 7',
-                explanation: '$365 = 7 \\times 52 + 1$. Cette année compte $52$ semaines complètes.'
+                quiz: { q: 'Un mois compte 31 jours. Combien de semaines complètes ce mois compte-t-il ?', a: '4' },
+                options: '4 ¤ 5 ¤ 3 ¤ 7',
+                explanation: '$31 = 7 \\times 4 + 3$. Ce mois compte $4$ semaines complètes.'
             },
             {
-                quiz: { q: 'Une année compte 365 jours. Une fois les semaines complètes comptées, combien de jours restent ?', a: '1' },
-                options: '1 ¤ 7 ¤ 52 ¤ 0',
-                explanation: '$365 = 7 \\times 52 + 1$. Il reste $1$ jour après les $52$ semaines complètes.'
+                quiz: { q: 'Un mois compte 31 jours. Une fois les semaines complètes comptées, combien de jours restent ?', a: '3' },
+                options: '3 ¤ 7 ¤ 4 ¤ 0',
+                explanation: '$31 = 7 \\times 4 + 3$. Il reste $3$ jours après les $4$ semaines complètes.'
             },
             {
-                quiz: { q: 'Quel est le reste de la division euclidienne de 58 par 9 ?', a: '4' },
-                options: '4 ¤ 6 ¤ 5 ¤ 9',
-                explanation: '$58 = 9 \\times 6 + 4$. Le reste est $4$.'
+                quiz: { q: 'Quel est le reste de la division euclidienne de 29 par 4 ?', a: '1' },
+                options: '1 ¤ 7 ¤ 4 ¤ 0',
+                explanation: '$29 = 4 \\times 7 + 1$. Le reste est $1$.'
             },
             {
-                quiz: { q: 'On veut répartir 127 jetons en piles de 15 jetons. Après avoir formé le plus de piles complètes possible, combien de jetons manque-t-il pour compléter une pile supplémentaire ?', a: '8' },
-                options: '8 ¤ 7 ¤ 15 ¤ 127',
-                explanation: '$127 = 15 \\times 8 + 7$ : il reste $7$ jetons. Il en manquerait $15 - 7 = 8$ pour compléter une pile de plus.'
+                quiz: { q: 'On veut répartir 46 jetons en piles de 10 jetons. Après avoir formé le plus de piles complètes possible, combien de jetons manque-t-il pour compléter une pile supplémentaire ?', a: '4' },
+                options: '4 ¤ 6 ¤ 10 ¤ 5',
+                explanation: '$46 = 10 \\times 4 + 6$ : il reste $6$ jetons. Il en manquerait $10 - 6 = 4$ pour compléter une pile de plus.'
             },
             {
-                quiz: { q: 'Un cinéma dispose de 240 fauteuils à installer par rangées de 35. Combien de rangées complètes peut-on former ?', a: '6' },
-                options: '6 ¤ 7 ¤ 5 ¤ 30',
-                explanation: '$240 = 35 \\times 6 + 30$. On peut former $6$ rangées complètes.'
+                quiz: { q: 'Un cinéma dispose de 57 fauteuils à installer par rangées de 8. Combien de rangées complètes peut-on former ?', a: '7' },
+                options: '7 ¤ 8 ¤ 1 ¤ 6',
+                explanation: '$57 = 8 \\times 7 + 1$. On peut former $7$ rangées complètes.'
             },
             {
-                quiz: { q: 'Un cinéma dispose de 240 fauteuils à installer par rangées de 35. Combien de fauteuils ne rentrent pas dans une rangée complète ?', a: '30' },
-                options: '30 ¤ 35 ¤ 6 ¤ 5',
-                explanation: '$240 = 35 \\times 6 + 30$. Il reste $30$ fauteuils qui ne forment pas une rangée complète.'
+                quiz: { q: 'Un cinéma dispose de 57 fauteuils à installer par rangées de 8. Combien de fauteuils ne rentrent pas dans une rangée complète ?', a: '1' },
+                options: '1 ¤ 7 ¤ 8 ¤ 0',
+                explanation: '$57 = 8 \\times 7 + 1$. Il reste $1$ fauteuil qui ne forme pas une rangée complète.'
             },
             {
-                quiz: { q: 'Quelle égalité correspond à la division euclidienne de 91 par 10 ?', a: '91 = 10 × 9 + 1' },
-                options: '91 = 10 × 9 + 1 ¤ 91 = 10 × 8 + 11 ¤ 91 = 10 × 9 - 1 ¤ 91 = 10 × 10 - 9',
-                explanation: 'Le reste doit être strictement inférieur au diviseur, et l\'écriture doit être une <strong>somme</strong> (pas une différence). Seule $91 = 10 \\times 9 + 1$ respecte ces deux conditions.'
+                quiz: { q: 'Quelle égalité correspond à la division euclidienne de 62 par 10 ?', a: '62 = 10 × 6 + 2' },
+                options: '62 = 10 × 6 + 2 ¤ 62 = 10 × 5 + 12 ¤ 62 = 10 × 7 - 8 ¤ 62 = 10 × 4 + 22',
+                explanation: 'Le reste doit être strictement inférieur au diviseur, et l\'écriture doit être une <strong>somme</strong> (pas une différence). Seule $62 = 10 \\times 6 + 2$ respecte ces deux conditions.'
             },
             {
-                quiz: { q: 'Quel est le reste de la division euclidienne de 162 par 14 ?', a: '8' },
-                options: '8 ¤ 11 ¤ 6 ¤ 14',
-                explanation: '$162 = 14 \\times 11 + 8$. Le reste est $8$.'
+                quiz: { q: 'Quel est le reste de la division euclidienne de 82 par 9 ?', a: '1' },
+                options: '1 ¤ 9 ¤ 8 ¤ 2',
+                explanation: '$82 = 9 \\times 9 + 1$. Le reste est $1$.'
             },
             {
-                quiz: { q: 'Un pâtissier a fabriqué 500 macarons qu\'il conditionne dans des boîtes de 23. Combien de boîtes peut-il remplir complètement ?', a: '21' },
-                options: '21 ¤ 22 ¤ 20 ¤ 17',
-                explanation: '$500 = 23 \\times 21 + 17$. Il peut remplir $21$ boîtes complètes.'
+                quiz: { q: 'Un pâtissier a fabriqué 75 macarons qu\'il conditionne dans des boîtes de 9. Combien de boîtes peut-il remplir complètement ?', a: '8' },
+                options: '8 ¤ 9 ¤ 3 ¤ 7',
+                explanation: '$75 = 9 \\times 8 + 3$. Il peut remplir $8$ boîtes complètes.'
+            },
+            {
+                quiz: { q: 'Quel est le reste de la division euclidienne de 39 par 5 ?', a: '4' },
+                options: '4 ¤ 7 ¤ 5 ¤ 3',
+                explanation: '$39 = 5 \\times 7 + 4$. Le reste est $4$.'
             }
         ],
 
@@ -578,9 +583,9 @@ const localQuestions_5eme_chapitre01 = {
                 explanation: '$0,08$ a $2$ chiffres après la virgule : on multiplie le dividende <strong>et</strong> le diviseur par $100$ : $2,4 \\div 0,08 = 240 \\div 8 = 30$.'
             },
             {
-                quiz: { q: 'Calcule $14 \\div 0,25$.', a: '56' },
-                options: '56 ¤ 0,56 ¤ 5600 ¤ 3,5',
-                explanation: '$0,25$ a $2$ chiffres après la virgule : on multiplie le dividende <strong>et</strong> le diviseur par $100$ : $14 \\div 0,25 = 1\\,400 \\div 25 = 56$.'
+                quiz: { q: 'Calcule $2,6 \\div 0,2$.', a: '13' },
+                options: '13 ¤ 1,3 ¤ 130 ¤ 0,13',
+                explanation: 'On multiplie le dividende <strong>et</strong> le diviseur par $10$ : $2,6 \\div 0,2 = 26 \\div 2 = 13$.'
             }
         ],
 
@@ -691,29 +696,29 @@ const localQuestions_5eme_chapitre01 = {
                 explanation: 'Parmi les diviseurs communs à $12$ et $18$ ($1, 2, 3, 6$), le plus grand est $6$.'
             },
             {
-                quiz: { q: 'Un jardinier veut répartir 24 tulipes et 36 roses dans des bouquets identiques (même nombre de tulipes et même nombre de roses dans chaque bouquet), sans qu\'il n\'en reste. Quel est le nombre maximal de bouquets qu\'il peut réaliser ?', a: '12' },
-                options: '12 ¤ 6 ¤ 4 ¤ 24',
-                explanation: 'Il faut trouver le plus grand diviseur commun à $24$ et $36$. C\'est $12$ (on vérifie : $24 = 12 \\times 2$ et $36 = 12 \\times 3$).'
+                quiz: { q: 'Un jardinier veut répartir 8 tulipes et 12 roses dans des bouquets identiques (même nombre de tulipes et même nombre de roses dans chaque bouquet), sans qu\'il n\'en reste. Quel est le nombre maximal de bouquets qu\'il peut réaliser ?', a: '4' },
+                options: '4 ¤ 2 ¤ 8 ¤ 12',
+                explanation: 'Diviseurs de $8$ : $1, 2, 4, 8$. Diviseurs de $12$ : $1, 2, 3, 4, 6, 12$. Le plus grand diviseur commun est $4$ (on vérifie : $8 = 4 \\times 2$ et $12 = 4 \\times 3$).'
             },
             {
-                quiz: { q: 'Une couturière dispose de 45 boutons rouges et 75 boutons bleus. Elle veut préparer des sachets identiques contenant chacun le même nombre de boutons rouges et le même nombre de boutons bleus, sans qu\'il n\'en reste. Quel est le nombre maximal de sachets qu\'elle peut préparer ?', a: '15' },
-                options: '15 ¤ 5 ¤ 9 ¤ 45',
-                explanation: 'Il faut trouver le plus grand diviseur commun à $45$ et $75$. C\'est $15$ (on vérifie : $45 = 15 \\times 3$ et $75 = 15 \\times 5$).'
+                quiz: { q: 'Une couturière dispose de 18 boutons rouges et 27 boutons bleus. Elle veut préparer des sachets identiques contenant chacun le même nombre de boutons rouges et le même nombre de boutons bleus, sans qu\'il n\'en reste. Quel est le nombre maximal de sachets qu\'elle peut préparer ?', a: '9' },
+                options: '9 ¤ 3 ¤ 18 ¤ 27',
+                explanation: 'Diviseurs de $18$ : $1, 2, 3, 6, 9, 18$. Diviseurs de $27$ : $1, 3, 9, 27$. Le plus grand diviseur commun est $9$ (on vérifie : $18 = 9 \\times 2$ et $27 = 9 \\times 3$).'
             },
             {
-                quiz: { q: 'Un professeur a 56 crayons et 84 gommes à répartir équitablement entre plusieurs élèves, sans qu\'il ne reste ni crayon ni gomme. Quel est le nombre maximal d\'élèves qu\'il peut servir ?', a: '28' },
-                options: '28 ¤ 14 ¤ 7 ¤ 56',
-                explanation: 'Il faut trouver le plus grand diviseur commun à $56$ et $84$. C\'est $28$ (on vérifie : $56 = 28 \\times 2$ et $84 = 28 \\times 3$).'
+                quiz: { q: 'Un professeur a 15 crayons et 20 gommes à répartir équitablement entre plusieurs élèves, sans qu\'il ne reste ni crayon ni gomme. Quel est le nombre maximal d\'élèves qu\'il peut servir ?', a: '5' },
+                options: '5 ¤ 3 ¤ 4 ¤ 15',
+                explanation: 'Diviseurs de $15$ : $1, 3, 5, 15$. Diviseurs de $20$ : $1, 2, 4, 5, 10, 20$. Le plus grand diviseur commun est $5$ (on vérifie : $15 = 5 \\times 3$ et $20 = 5 \\times 4$).'
             },
             {
-                quiz: { q: 'On veut carreler une pièce rectangulaire de 72 cm sur 90 cm avec des carreaux carrés identiques, sans aucune découpe. Quelle est la plus grande taille possible (en cm) pour le côté de ces carreaux ?', a: '18' },
-                options: '18 ¤ 9 ¤ 6 ¤ 36',
-                explanation: 'Il faut trouver le plus grand diviseur commun à $72$ et $90$. C\'est $18$ (on vérifie : $72 = 18 \\times 4$ et $90 = 18 \\times 5$).'
+                quiz: { q: 'On veut carreler une pièce rectangulaire de 14 m sur 21 m avec des carreaux carrés identiques, sans aucune découpe. Quelle est la plus grande taille possible (en m) pour le côté de ces carreaux ?', a: '7' },
+                options: '7 ¤ 1 ¤ 2 ¤ 14',
+                explanation: 'Diviseurs de $14$ : $1, 2, 7, 14$. Diviseurs de $21$ : $1, 3, 7, 21$. Le plus grand diviseur commun est $7$ : les carreaux mesurent $7$ m de côté (on vérifie : $14 = 7 \\times 2$ et $21 = 7 \\times 3$).'
             },
             {
-                quiz: { q: 'Un boulanger a préparé 84 croissants et 98 pains au chocolat. Il veut composer des plateaux identiques contenant le même nombre de croissants et le même nombre de pains au chocolat, sans qu\'il n\'en reste. Quel est le nombre maximal de plateaux qu\'il peut composer ?', a: '14' },
-                options: '14 ¤ 7 ¤ 28 ¤ 84',
-                explanation: 'Il faut trouver le plus grand diviseur commun à $84$ et $98$. C\'est $14$ (on vérifie : $84 = 14 \\times 6$ et $98 = 14 \\times 7$).'
+                quiz: { q: 'Un boulanger a préparé 16 croissants et 24 pains au chocolat. Il veut composer des plateaux identiques contenant le même nombre de croissants et le même nombre de pains au chocolat, sans qu\'il n\'en reste. Quel est le nombre maximal de plateaux qu\'il peut composer ?', a: '8' },
+                options: '8 ¤ 4 ¤ 2 ¤ 16',
+                explanation: 'Diviseurs de $16$ : $1, 2, 4, 8, 16$. Diviseurs de $24$ : $1, 2, 3, 4, 6, 8, 12, 24$. Le plus grand diviseur commun est $8$ (on vérifie : $16 = 8 \\times 2$ et $24 = 8 \\times 3$).'
             }
         ]
 };
