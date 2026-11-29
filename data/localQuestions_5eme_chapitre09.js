@@ -770,138 +770,724 @@ const localQuestions_5eme_chapitre09 = {
 
     "509211": [
             {
-                quiz: { q: `Deux angles alternes-internes (formés par une sécante coupant deux droites) sont situés...`, a: `entre les deux droites, de part et d'autre de la sécante` },
-                options: `entre les deux droites, de part et d'autre de la sécante ¤ entre les deux droites, du même côté de la sécante ¤ à l'extérieur des deux droites, du même côté ¤ au même sommet, l'un en face de l'autre`,
-                explanation: `Deux angles <strong>alternes-internes</strong> sont situés entre les deux droites (à l'"intérieur"), et de part et d'autre de la sécante (l'un à gauche, l'autre à droite).`
-            },
-            {
-                quiz: { q: `Deux angles correspondants (formés par une sécante coupant deux droites) sont situés...`, a: `du même côté de la sécante, à la même position par rapport à chaque droite` },
-                options: `du même côté de la sécante, à la même position par rapport à chaque droite ¤ de part et d'autre de la sécante, entre les deux droites ¤ au même sommet, l'un en face de l'autre ¤ l'un à l'intérieur, l'autre à l'extérieur, du même côté`,
-                explanation: `Deux angles <strong>correspondants</strong> sont situés du même côté de la sécante, et occupent la même position par rapport à chacune des deux droites (par exemple, tous les deux "en haut à droite" de leur point d'intersection).`
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 160.0,200.0 L 181.5,176.2 A 32,32 0 0 0 128.0,200.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 250.1,100.0 L 271.5,76.2 A 32,32 0 0 0 218.1,100.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 160.0,200.0 L 128.0,200.0 A 32,32 0 0 0 138.6,223.8 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 160.0,200.0 L 192.0,200.0 A 32,32 0 0 0 181.5,176.2 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 250.1,100.0 L 218.1,100.0 A 32,32 0 0 0 228.7,123.8 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="80.8" y1="288.0" x2="329.3" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.1" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="160.0" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="85.1" y="267.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#FB8C00;">orange</strong> ?</p>`, a: `rouge` },
+                options: `bleu ¤ rouge ¤ violet ¤ vert`,
+                explanation: `Les angles <strong style="color:#FB8C00;">orange</strong> et <strong style="color:#E53935;">rouge</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 160.0,200.0 L 181.5,176.2 A 32,32 0 0 0 128.0,200.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 250.1,100.0 L 271.5,76.2 A 32,32 0 0 0 218.1,100.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="80.8" y1="288.0" x2="329.3" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.1" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="160.0" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="85.1" y="267.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="264.6,220.0 247.0,200.9 246.3,201.5 245.7,202.2 245.1,202.8 244.5,203.5 244.0,204.2 243.4,204.9 242.9,205.7 242.4,206.4 242.0,207.2 241.6,208.0 241.2,208.8 240.8,209.6 240.4,210.4 240.1,211.2 239.8,212.1 239.6,212.9 239.3,213.8 239.2,214.7 239.0,215.6 238.8,216.4 238.7,217.3 238.7,218.2 238.6,219.1 238.6,220.0" fill="#B5651D" fill-opacity="0.45"/>
-<text x="226.1" y="203.2" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">1</text>
-<polygon points="264.6,220.0 290.6,220.0 290.5,217.5 290.1,215.0 289.5,212.6 288.7,210.2 287.6,207.9 286.4,205.8 284.9,203.7 283.2,201.9 281.4,200.2 279.4,198.6 277.3,197.3 275.0,196.2 272.7,195.3 270.3,194.6 267.8,194.2 265.3,194.0 262.8,194.1 260.3,194.4 257.9,194.9 255.5,195.7 253.2,196.7 251.0,197.9 248.9,199.3 247.0,200.9" fill="#2F7D3C" fill-opacity="0.45"/>
-<text x="281.4" y="181.5" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">2</text>
-</svg><p style="margin-top:8px;">L'angle bleu est situé au point $A$. Lequel des deux angles marqués en $B$ (1 ou 2) est alterne-interne avec l'angle bleu ?</p>`, a: `Angle 1` },
-                options: `Angle 1 ¤ Angle 2 ¤ Les deux ¤ Aucun des deux`,
-                explanation: `L'angle bleu est à l'intérieur des deux droites, à droite de la sécante. L'<strong>angle 1</strong> est lui aussi à l'intérieur, mais à gauche de la sécante : c'est la position alterne-interne. L'angle 2 est à l'intérieur mais du même côté (à droite) que l'angle bleu : ce n'est pas la bonne position.`
+<path d="M 250.0,135.7 L 250.0,167.7 A 32,32 0 0 0 276.8,118.3 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 150.0,200.7 L 150.0,232.7 A 32,32 0 0 0 176.8,183.3 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 150.0,200.7 L 123.2,218.1 A 32,32 0 0 0 150.0,232.7 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,135.7 L 276.8,118.3 A 32,32 0 0 0 250.0,103.7 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 150.0,200.7 L 176.8,183.3 A 32,32 0 0 0 150.0,168.7 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="46.1" x2="15.5" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="200.7" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="135.7" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,93.0 156.0,106.0 144.0,106.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="136.0" y="271.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="377.2" y="74.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#43A047;">vert</strong> ?</p>`, a: `violet` },
+                options: `bleu ¤ rouge ¤ violet ¤ orange`,
+                explanation: `Les angles <strong style="color:#43A047;">vert</strong> et <strong style="color:#8E24AA;">violet</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 250.0,135.7 L 250.0,167.7 A 32,32 0 0 0 276.8,118.3 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 150.0,200.7 L 150.0,232.7 A 32,32 0 0 0 176.8,183.3 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="46.1" x2="15.5" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="200.7" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="135.7" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,93.0 156.0,106.0 144.0,106.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="136.0" y="271.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="377.2" y="74.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="264.6,220.0 282.2,239.1 282.9,238.5 283.5,237.8 284.1,237.2 284.7,236.5 285.2,235.8 285.8,235.1 286.3,234.3 286.8,233.6 287.2,232.8 287.6,232.0 288.0,231.2 288.4,230.4 288.8,229.6 289.1,228.8 289.4,227.9 289.6,227.1 289.9,226.2 290.1,225.3 290.2,224.4 290.4,223.6 290.5,222.7 290.5,221.8 290.6,220.9 290.6,220.0" fill="#B5651D" fill-opacity="0.45"/>
-<text x="303.1" y="236.8" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">1</text>
-<polygon points="264.6,220.0 238.6,220.0 238.7,222.5 239.1,225.0 239.7,227.4 240.5,229.8 241.6,232.1 242.8,234.2 244.3,236.3 246.0,238.1 247.8,239.8 249.8,241.4 251.9,242.7 254.2,243.8 256.5,244.7 258.9,245.4 261.4,245.8 263.9,246.0 266.4,245.9 268.9,245.6 271.4,245.1 273.7,244.3 276.0,243.3 278.2,242.1 280.3,240.7 282.2,239.1" fill="#2F7D3C" fill-opacity="0.45"/>
-<text x="247.8" y="258.5" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">2</text>
-</svg><p style="margin-top:8px;">L'angle bleu est situé au point $A$. Lequel des deux angles marqués en $B$ (1 ou 2) est correspondant à l'angle bleu ?</p>`, a: `Angle 1` },
-                options: `Angle 1 ¤ Angle 2 ¤ Les deux ¤ Aucun des deux`,
-                explanation: `L'angle bleu est à droite de la sécante, sous la droite (d1). L'<strong>angle 1</strong> occupe exactement la même position par rapport à (d2) (à droite de la sécante, sous la droite) : c'est l'angle correspondant. L'angle 2 est à gauche de la sécante : ce n'est pas la bonne position.`
-            },
-            {
-                quiz: { q: `Combien de paires d'angles alternes-internes peut-on former à partir d'une sécante qui coupe deux droites ?`, a: `2` },
-                options: `2 ¤ 1 ¤ 3 ¤ 4`,
-                explanation: `Une sécante qui coupe deux droites forme 4 angles "intérieurs" au total (2 en chaque point d'intersection), ce qui donne exactement <strong>deux</strong> paires distinctes d'angles alternes-internes.`
-            },
-            {
-                quiz: { q: `Une sécante coupe deux droites en deux points distincts. Combien d'angles sont formés au total, en comptant les deux points d'intersection ?`, a: `8` },
-                options: `8 ¤ 4 ¤ 6 ¤ 2`,
-                explanation: `Chaque point d'intersection de deux droites forme 4 angles. Avec deux points d'intersection, cela fait $4 \\times 2 = 8$ angles au total.`
-            },
-            {
-                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="135.4,80.0 109.4,80.0 109.5,82.5 109.9,85.0 110.5,87.4 111.3,89.8 112.4,92.1 113.6,94.2 115.1,96.3 116.8,98.1 118.6,99.8 120.6,101.4 122.7,102.7 125.0,103.8 127.3,104.7 129.7,105.4 132.2,105.8 134.7,106.0 137.2,105.9 139.7,105.6 142.2,105.1 144.5,104.3 146.8,103.3 149.0,102.1 151.1,100.7 153.0,99.1" fill="#B5651D" fill-opacity="0.45"/>
-</svg><p style="margin-top:8px;">Sur la figure, les angles bleu et orange sont tous les deux situés au sommet $A$. Sont-ils alternes-internes ?</p>`, a: `Non, ce sont des angles adjacents (même sommet)` },
-                options: `Non, ce sont des angles adjacents (même sommet) ¤ Oui, ce sont des alternes-internes ¤ Oui, ce sont des correspondants ¤ Ce sont des angles opposés par le sommet`,
-                explanation: `Attention : les angles alternes-internes (ou correspondants) sont toujours situés à <strong>deux sommets différents</strong>. Ici, les deux angles colorés partagent le même sommet $A$ et un côté commun : ce sont simplement des angles <strong>adjacents</strong>.`
+<path d="M 181.0,102.3 L 183.8,134.2 A 32,32 0 0 0 207.2,83.9 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 191.0,217.3 L 193.8,249.2 A 32,32 0 0 0 217.3,199.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 191.0,217.3 L 188.3,185.4 A 32,32 0 0 0 164.8,235.7 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 181.0,102.3 L 207.2,83.9 A 32,32 0 0 0 178.2,70.4 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 191.0,217.3 L 217.3,199.0 A 32,32 0 0 0 188.3,185.4 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="12.0" y1="220.6" x2="309.9" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="90.1" y1="288.0" x2="388.0" y2="79.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="197.2" y1="288.0" x2="173.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="181.0" cy="102.3" r="3" fill="#1A1A1A"/>
+<circle cx="191.0" cy="217.3" r="3" fill="#1A1A1A"/>
+<polygon points="37.8,202.5 30.6,214.9 23.7,205.1" fill="#1A1A1A"/>
+<polygon points="111.5,273.0 104.3,285.4 97.4,275.5" fill="#1A1A1A"/>
+<text x="283.9" y="18.2" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="129.6" y="248.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="209.3" y="269.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#FB8C00;">orange</strong> ?</p>`, a: `rouge` },
+                options: `bleu ¤ rouge ¤ violet ¤ vert`,
+                explanation: `Les angles <strong style="color:#FB8C00;">orange</strong> et <strong style="color:#E53935;">rouge</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 181.0,102.3 L 183.8,134.2 A 32,32 0 0 0 207.2,83.9 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 191.0,217.3 L 193.8,249.2 A 32,32 0 0 0 217.3,199.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="12.0" y1="220.6" x2="309.9" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="90.1" y1="288.0" x2="388.0" y2="79.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="197.2" y1="288.0" x2="173.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="181.0" cy="102.3" r="3" fill="#1A1A1A"/>
+<circle cx="191.0" cy="217.3" r="3" fill="#1A1A1A"/>
+<polygon points="37.8,202.5 30.6,214.9 23.7,205.1" fill="#1A1A1A"/>
+<polygon points="111.5,273.0 104.3,285.4 97.4,275.5" fill="#1A1A1A"/>
+<text x="283.9" y="18.2" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="129.6" y="248.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="209.3" y="269.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="264.6,220.0 282.2,239.1 282.9,238.5 283.5,237.8 284.1,237.2 284.7,236.5 285.2,235.8 285.8,235.1 286.3,234.3 286.8,233.6 287.2,232.8 287.6,232.0 288.0,231.2 288.4,230.4 288.8,229.6 289.1,228.8 289.4,227.9 289.6,227.1 289.9,226.2 290.1,225.3 290.2,224.4 290.4,223.6 290.5,222.7 290.5,221.8 290.6,220.9 290.6,220.0" fill="#B5651D" fill-opacity="0.45"/>
-</svg><p style="margin-top:8px;">Comment qualifie-t-on les deux angles colorés sur cette figure ?</p>`, a: `Correspondants` },
-                options: `Correspondants ¤ Alternes-internes ¤ Opposés par le sommet ¤ Adjacents`,
-                explanation: `Les deux angles colorés sont du même côté de la sécante, et occupent la même position par rapport à leur droite respective : ce sont des angles <strong>correspondants</strong>.`
+<path d="M 259.4,100.0 L 227.4,100.0 A 32,32 0 0 0 240.6,125.9 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 186.7,200.0 L 154.7,200.0 A 32,32 0 0 0 167.9,225.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 186.7,200.0 L 218.7,200.0 A 32,32 0 0 0 205.5,174.1 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 259.4,100.0 L 240.6,125.9 A 32,32 0 0 0 291.4,100.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 186.7,200.0 L 205.5,174.1 A 32,32 0 0 0 154.7,200.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="388.0" y1="200.0" x2="12.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="100.0" x2="12.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="323.3" y1="12.0" x2="122.8" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="186.7" cy="200.0" r="3" fill="#1A1A1A"/>
+<circle cx="259.4" cy="100.0" r="3" fill="#1A1A1A"/>
+<polygon points="363.0,200.0 376.0,194.0 376.0,206.0" fill="#1A1A1A"/>
+<polygon points="363.0,100.0 376.0,94.0 376.0,106.0" fill="#1A1A1A"/>
+<text x="330.0" y="219.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="330.0" y="119.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="321.7" y="43.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#43A047;">vert</strong> ?</p>`, a: `violet` },
+                options: `bleu ¤ rouge ¤ violet ¤ orange`,
+                explanation: `Les angles <strong style="color:#43A047;">vert</strong> et <strong style="color:#8E24AA;">violet</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 259.4,100.0 L 227.4,100.0 A 32,32 0 0 0 240.6,125.9 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 186.7,200.0 L 154.7,200.0 A 32,32 0 0 0 167.9,225.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="388.0" y1="200.0" x2="12.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="100.0" x2="12.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="323.3" y1="12.0" x2="122.8" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="186.7" cy="200.0" r="3" fill="#1A1A1A"/>
+<circle cx="259.4" cy="100.0" r="3" fill="#1A1A1A"/>
+<polygon points="363.0,200.0 376.0,194.0 376.0,206.0" fill="#1A1A1A"/>
+<polygon points="363.0,100.0 376.0,94.0 376.0,106.0" fill="#1A1A1A"/>
+<text x="330.0" y="219.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="330.0" y="119.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="321.7" y="43.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="264.6,220.0 247.0,200.9 246.3,201.5 245.7,202.2 245.1,202.8 244.5,203.5 244.0,204.2 243.4,204.9 242.9,205.7 242.4,206.4 242.0,207.2 241.6,208.0 241.2,208.8 240.8,209.6 240.4,210.4 240.1,211.2 239.8,212.1 239.6,212.9 239.3,213.8 239.2,214.7 239.0,215.6 238.8,216.4 238.7,217.3 238.7,218.2 238.6,219.1 238.6,220.0" fill="#B5651D" fill-opacity="0.45"/>
-</svg><p style="margin-top:8px;">Comment qualifie-t-on les deux angles colorés sur cette figure ?</p>`, a: `Alternes-internes` },
-                options: `Alternes-internes ¤ Correspondants ¤ Adjacents ¤ Opposés par le sommet`,
-                explanation: `Les deux angles colorés sont situés entre les deux droites (à l'intérieur), de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>.`
+<path d="M 245.1,118.3 L 271.0,99.5 A 32,32 0 0 0 217.4,102.3 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 156.6,182.7 L 182.5,163.9 A 32,32 0 0 0 128.9,166.7 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 245.1,118.3 L 217.4,102.3 A 32,32 0 0 0 219.3,137.1 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 156.6,182.7 L 130.7,201.5 A 32,32 0 0 0 184.3,198.7 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 156.6,182.7 L 184.3,198.7 A 32,32 0 0 0 182.5,163.9 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="61.0" y1="12.0" x2="388.0" y2="200.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="99.2" x2="339.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="287.7" x2="388.0" y2="14.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="245.1" cy="118.3" r="3" fill="#1A1A1A"/>
+<circle cx="156.6" cy="182.7" r="3" fill="#1A1A1A"/>
+<polygon points="92.5,30.2 78.2,28.9 84.2,18.5" fill="#1A1A1A"/>
+<polygon points="42.5,116.8 28.2,115.5 34.2,105.1" fill="#1A1A1A"/>
+<text x="375.9" y="182.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="327.0" y="269.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="21.6" y="268.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#1E88E5;">bleu</strong> ?</p>`, a: `vert` },
+                options: `rouge ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#1E88E5;">bleu</strong> et <strong style="color:#43A047;">vert</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 245.1,118.3 L 271.0,99.5 A 32,32 0 0 0 217.4,102.3 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 156.6,182.7 L 182.5,163.9 A 32,32 0 0 0 128.9,166.7 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="61.0" y1="12.0" x2="388.0" y2="200.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="99.2" x2="339.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="287.7" x2="388.0" y2="14.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="245.1" cy="118.3" r="3" fill="#1A1A1A"/>
+<circle cx="156.6" cy="182.7" r="3" fill="#1A1A1A"/>
+<polygon points="92.5,30.2 78.2,28.9 84.2,18.5" fill="#1A1A1A"/>
+<polygon points="42.5,116.8 28.2,115.5 34.2,105.1" fill="#1A1A1A"/>
+<text x="375.9" y="182.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="327.0" y="269.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="21.6" y="268.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="20.0" y1="80.0" x2="380.0" y2="80.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="20.0" y1="220.0" x2="380.0" y2="220.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="94.7" y1="35.9" x2="305.3" y2="264.1" stroke="#1A1A1A" stroke-width="2.5"/>
-<circle cx="135.4" cy="80.0" r="3" fill="#1A1A1A"/>
-<circle cx="264.6" cy="220.0" r="3" fill="#1A1A1A"/>
-<text x="119.4" y="74.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="274.6" y="238.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="30.0" y="72.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d1)</text>
-<text x="30.0" y="212.0" font-size="13" fill="#1A1A1A" text-anchor="start">(d2)</text>
-<text x="278.0" y="280.0" font-size="13" fill="#1A1A1A" text-anchor="start">(Δ)</text>
-<polygon points="135.4,80.0 153.0,99.1 153.7,98.5 154.3,97.8 154.9,97.2 155.5,96.5 156.0,95.8 156.6,95.1 157.1,94.3 157.6,93.6 158.0,92.8 158.4,92.0 158.8,91.2 159.2,90.4 159.6,89.6 159.9,88.8 160.2,87.9 160.4,87.1 160.7,86.2 160.8,85.3 161.0,84.5 161.2,83.6 161.3,82.7 161.3,81.8 161.4,80.9 161.4,80.0" fill="#2E5C8A" fill-opacity="0.45"/>
-<polygon points="264.6,220.0 290.6,220.0 290.5,217.5 290.1,215.0 289.5,212.6 288.7,210.2 287.6,207.9 286.4,205.8 284.9,203.7 283.2,201.9 281.4,200.2 279.4,198.6 277.3,197.3 275.0,196.2 272.7,195.3 270.3,194.6 267.8,194.2 265.3,194.0 262.8,194.1 260.3,194.4 257.9,194.9 255.5,195.7 253.2,196.7 251.0,197.9 248.9,199.3 247.0,200.9" fill="#B5651D" fill-opacity="0.45"/>
-</svg><p style="margin-top:8px;">Comment qualifie-t-on les deux angles colorés sur cette figure ?</p>`, a: `Aucune de ces deux relations` },
-                options: `Aucune de ces deux relations ¤ Correspondants ¤ Alternes-internes ¤ Adjacents`,
-                explanation: `Les deux angles colorés sont bien tous les deux à l'intérieur des deux droites, mais du <strong>même côté</strong> de la sécante : ce ne sont donc ni des angles alternes-internes (qui seraient de part et d'autre), ni des angles correspondants (qui seraient un intérieur et un extérieur). Cette configuration n'a pas de nom particulier au collège.`
+<path d="M 250.0,158.9 L 221.0,145.4 A 32,32 0 0 0 250.0,190.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 150.0,112.3 L 121.0,98.8 A 32,32 0 0 0 150.0,144.3 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 150.0,112.3 L 150.0,80.3 A 32,32 0 0 0 121.0,98.8 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,158.9 L 250.0,190.9 A 32,32 0 0 0 279.0,172.5 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 150.0,112.3 L 179.0,125.8 A 32,32 0 0 0 150.0,80.3 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="250.0" y1="12.0" x2="250.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="150.0" y1="12.0" x2="150.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="48.0" x2="388.0" y2="223.3" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.0" cy="158.9" r="3" fill="#1A1A1A"/>
+<circle cx="150.0" cy="112.3" r="3" fill="#1A1A1A"/>
+<polygon points="250.0,37.0 244.0,24.0 256.0,24.0" fill="#1A1A1A"/>
+<polygon points="150.0,227.0 144.0,214.0 156.0,214.0" fill="#1A1A1A"/>
+<text x="264.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="164.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="37.9" y="49.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#8E24AA;">violet</strong> ?</p>`, a: `bleu` },
+                options: `bleu ¤ rouge ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#8E24AA;">violet</strong> et <strong style="color:#1E88E5;">bleu</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 250.0,158.9 L 221.0,145.4 A 32,32 0 0 0 250.0,190.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 150.0,112.3 L 121.0,98.8 A 32,32 0 0 0 150.0,144.3 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="250.0" y1="12.0" x2="250.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="150.0" y1="12.0" x2="150.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="48.0" x2="388.0" y2="223.3" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.0" cy="158.9" r="3" fill="#1A1A1A"/>
+<circle cx="150.0" cy="112.3" r="3" fill="#1A1A1A"/>
+<polygon points="250.0,37.0 244.0,24.0 256.0,24.0" fill="#1A1A1A"/>
+<polygon points="150.0,227.0 144.0,214.0 156.0,214.0" fill="#1A1A1A"/>
+<text x="264.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="164.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="37.9" y="49.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 171.8,100.0 L 153.0,74.1 A 32,32 0 0 0 139.8,100.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 244.4,200.0 L 225.6,174.1 A 32,32 0 0 0 212.4,200.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 171.8,100.0 L 203.8,100.0 A 32,32 0 0 0 153.0,74.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 244.4,200.0 L 263.2,225.9 A 32,32 0 0 0 276.4,200.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 171.8,100.0 L 190.6,125.9 A 32,32 0 0 0 203.8,100.0 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="308.4" y1="288.0" x2="107.9" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="52.0" y1="288.0" x2="61.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="171.8" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="244.4" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="287.0,100.0 274.0,106.0 274.0,94.0" fill="#1A1A1A"/>
+<polygon points="127.0,200.0 114.0,206.0 114.0,194.0" fill="#1A1A1A"/>
+<text x="366.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="366.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="284.1" y="283.4" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="38.7" y="270.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#1E88E5;">bleu</strong> ?</p>`, a: `vert` },
+                options: `rouge ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#1E88E5;">bleu</strong> et <strong style="color:#43A047;">vert</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 171.8,100.0 L 153.0,74.1 A 32,32 0 0 0 139.8,100.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 244.4,200.0 L 225.6,174.1 A 32,32 0 0 0 212.4,200.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="308.4" y1="288.0" x2="107.9" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="52.0" y1="288.0" x2="61.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="171.8" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="244.4" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="287.0,100.0 274.0,106.0 274.0,94.0" fill="#1A1A1A"/>
+<polygon points="127.0,200.0 114.0,206.0 114.0,194.0" fill="#1A1A1A"/>
+<text x="366.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="366.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="284.1" y="283.4" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="38.7" y="270.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 258.2,76.3 L 276.1,49.7 A 32,32 0 0 0 239.9,50.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 204.3,156.2 L 222.2,129.7 A 32,32 0 0 0 186.0,130.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 258.2,76.3 L 239.9,50.1 A 32,32 0 0 0 240.4,102.8 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 258.2,76.3 L 276.6,102.5 A 32,32 0 0 0 276.1,49.7 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 204.3,156.2 L 186.0,130.0 A 32,32 0 0 0 186.4,182.7 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="296.6" y1="288.0" x2="103.4" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="261.6" x2="213.2" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="301.6" y1="12.0" x2="115.4" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="186.8" y1="288.0" x2="12.0" y2="38.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="204.3" cy="156.2" r="3" fill="#1A1A1A"/>
+<circle cx="258.2" cy="76.3" r="3" fill="#1A1A1A"/>
+<polygon points="282.0,267.1 294.4,274.3 284.6,281.2" fill="#1A1A1A"/>
+<polygon points="367.2,231.9 379.6,239.1 369.8,246.0" fill="#1A1A1A"/>
+<polygon points="99.3,163.1 111.7,170.3 101.9,177.2" fill="#1A1A1A"/>
+<text x="251.9" y="253.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="214.4" y="43.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="300.9" y="43.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="185.6" y="266.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$, $(d_2)$ et $(d_3)$ sont parallèles. On s'intéresse aux angles formés par $(\\Delta)$ avec $(d_1)$ et $(d_2)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#E53935;">rouge</strong> ?</p>`, a: `orange` },
+                options: `bleu ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#E53935;">rouge</strong> et <strong style="color:#FB8C00;">orange</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 258.2,76.3 L 276.1,49.7 A 32,32 0 0 0 239.9,50.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 204.3,156.2 L 222.2,129.7 A 32,32 0 0 0 186.0,130.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="296.6" y1="288.0" x2="103.4" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="261.6" x2="213.2" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="301.6" y1="12.0" x2="115.4" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="186.8" y1="288.0" x2="12.0" y2="38.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="204.3" cy="156.2" r="3" fill="#1A1A1A"/>
+<circle cx="258.2" cy="76.3" r="3" fill="#1A1A1A"/>
+<polygon points="282.0,267.1 294.4,274.3 284.6,281.2" fill="#1A1A1A"/>
+<polygon points="367.2,231.9 379.6,239.1 369.8,246.0" fill="#1A1A1A"/>
+<polygon points="99.3,163.1 111.7,170.3 101.9,177.2" fill="#1A1A1A"/>
+<text x="251.9" y="253.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="214.4" y="43.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="300.9" y="43.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="185.6" y="266.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,175.3 L 150.0,143.3 A 32,32 0 0 0 125.5,195.9 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,91.4 L 250.0,59.4 A 32,32 0 0 0 225.5,112.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 150.0,175.3 L 150.0,207.3 A 32,32 0 0 0 174.5,154.7 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 250.0,91.4 L 274.5,70.8 A 32,32 0 0 0 250.0,59.4 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 250.0,91.4 L 250.0,123.4 A 32,32 0 0 0 274.5,70.8 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="344.6" y1="12.0" x2="15.7" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="284.0" x2="75.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="175.3" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="91.4" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,263.0 156.0,276.0 144.0,276.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="164.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="336.8" y="41.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="362.2" y="285.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#E53935;">rouge</strong> ?</p>`, a: `bleu` },
+                options: `bleu ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#E53935;">rouge</strong> et <strong style="color:#1E88E5;">bleu</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,175.3 L 150.0,143.3 A 32,32 0 0 0 125.5,195.9 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,91.4 L 250.0,59.4 A 32,32 0 0 0 225.5,112.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="344.6" y1="12.0" x2="15.7" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="284.0" x2="75.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="175.3" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="91.4" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,263.0 156.0,276.0 144.0,276.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="164.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="336.8" y="41.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="362.2" y="285.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 207.9,136.3 L 239.4,130.7 A 32,32 0 0 0 223.9,108.6 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 92.2,156.7 L 123.7,151.1 A 32,32 0 0 0 108.2,129.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 92.2,156.7 L 108.2,129.0 A 32,32 0 0 0 60.7,162.2 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 207.9,136.3 L 191.9,164.0 A 32,32 0 0 0 239.4,130.7 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 92.2,156.7 L 76.2,184.4 A 32,32 0 0 0 123.7,151.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="16.4" y1="288.0" x2="175.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="120.3" y1="288.0" x2="279.7" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="104.5" x2="12.0" y2="170.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="224.2" y1="288.0" x2="383.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="92.2" cy="156.7" r="3" fill="#1A1A1A"/>
+<circle cx="207.9" cy="136.3" r="3" fill="#1A1A1A"/>
+<polygon points="40.6,246.2 39.3,260.4 28.9,254.4" fill="#1A1A1A"/>
+<polygon points="133.5,265.2 132.2,279.4 121.8,273.4" fill="#1A1A1A"/>
+<polygon points="236.4,266.9 235.1,281.1 224.7,275.1" fill="#1A1A1A"/>
+<text x="152.6" y="29.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="137.2" y="235.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="368.8" y="127.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="241.1" y="235.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$, $(d_2)$ et $(d_3)$ sont parallèles. On s'intéresse aux angles formés par $(\\Delta)$ avec $(d_1)$ et $(d_2)$.<br>Quel est l'angle <strong>correspondant</strong> à l'angle <strong style="color:#8E24AA;">violet</strong> ?</p>`, a: `orange` },
+                options: `bleu ¤ rouge ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#8E24AA;">violet</strong> et <strong style="color:#FB8C00;">orange</strong> sont situés du même côté de la sécante et occupent la même position par rapport aux deux droites parallèles : ce sont des angles <strong>correspondants</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 207.9,136.3 L 239.4,130.7 A 32,32 0 0 0 223.9,108.6 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 92.2,156.7 L 123.7,151.1 A 32,32 0 0 0 108.2,129.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="16.4" y1="288.0" x2="175.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="120.3" y1="288.0" x2="279.7" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="104.5" x2="12.0" y2="170.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="224.2" y1="288.0" x2="383.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="92.2" cy="156.7" r="3" fill="#1A1A1A"/>
+<circle cx="207.9" cy="136.3" r="3" fill="#1A1A1A"/>
+<polygon points="40.6,246.2 39.3,260.4 28.9,254.4" fill="#1A1A1A"/>
+<polygon points="133.5,265.2 132.2,279.4 121.8,273.4" fill="#1A1A1A"/>
+<polygon points="236.4,266.9 235.1,281.1 224.7,275.1" fill="#1A1A1A"/>
+<text x="152.6" y="29.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="137.2" y="235.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="368.8" y="127.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="241.1" y="235.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 250.0,162.7 L 250.0,130.7 A 32,32 0 0 0 222.6,146.3 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 150.0,102.7 L 150.0,134.7 A 32,32 0 0 0 177.4,119.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 150.0,102.7 L 177.4,119.1 A 32,32 0 0 0 150.0,70.7 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 250.0,162.7 L 250.0,194.7 A 32,32 0 0 0 277.4,179.2 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 250.0,162.7 L 277.4,179.2 A 32,32 0 0 0 250.0,130.7 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="245.7" x2="12.0" y2="19.7" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="102.7" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="162.7" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,263.0 156.0,276.0 144.0,276.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="136.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="361.9" y="251.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#8E24AA;">violet</strong> ?</p>`, a: `rouge` },
+                options: `bleu ¤ rouge ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#8E24AA;">violet</strong> et <strong style="color:#E53935;">rouge</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 250.0,162.7 L 250.0,130.7 A 32,32 0 0 0 222.6,146.3 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 150.0,102.7 L 150.0,134.7 A 32,32 0 0 0 177.4,119.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="245.7" x2="12.0" y2="19.7" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="102.7" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="162.7" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,263.0 156.0,276.0 144.0,276.0" fill="#1A1A1A"/>
+<polygon points="250.0,263.0 256.0,276.0 244.0,276.0" fill="#1A1A1A"/>
+<text x="136.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="235.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="361.9" y="251.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 178.0,200.0 L 210.0,200.0 A 32,32 0 0 0 191.5,171.0 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 224.6,100.0 L 192.6,100.0 A 32,32 0 0 0 211.1,129.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 224.6,100.0 L 238.1,71.0 A 32,32 0 0 0 192.6,100.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 178.0,200.0 L 146.0,200.0 A 32,32 0 0 0 164.4,229.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 178.0,200.0 L 164.4,229.0 A 32,32 0 0 0 210.0,200.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="136.9" y1="288.0" x2="265.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="224.6" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="178.0" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="133.5" y="267.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#8E24AA;">violet</strong> ?</p>`, a: `orange` },
+                options: `bleu ¤ rouge ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#8E24AA;">violet</strong> et <strong style="color:#FB8C00;">orange</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 178.0,200.0 L 210.0,200.0 A 32,32 0 0 0 191.5,171.0 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 224.6,100.0 L 192.6,100.0 A 32,32 0 0 0 211.1,129.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="136.9" y1="288.0" x2="265.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="224.6" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="178.0" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="133.5" y="267.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 261.2,136.1 L 236.7,115.5 A 32,32 0 0 0 233.2,151.6 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 167.5,188.0 L 192.0,208.6 A 32,32 0 0 0 195.5,172.5 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 167.5,188.0 L 195.5,172.5 A 32,32 0 0 0 143.0,167.4 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 167.5,188.0 L 143.0,167.4 A 32,32 0 0 0 139.5,203.5 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 261.2,136.1 L 289.2,120.5 A 32,32 0 0 0 236.7,115.5 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="113.3" y1="12.0" x2="388.0" y2="242.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="57.5" x2="286.7" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="274.2" x2="388.0" y2="65.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="261.2" cy="136.1" r="3" fill="#1A1A1A"/>
+<circle cx="167.5" cy="188.0" r="3" fill="#1A1A1A"/>
+<polygon points="137.9,32.6 124.1,28.9 131.8,19.7" fill="#1A1A1A"/>
+<polygon points="43.0,83.5 29.2,79.8 36.9,70.6" fill="#1A1A1A"/>
+<text x="362.1" y="244.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="278.8" y="268.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="24.5" y="256.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#43A047;">vert</strong> ?</p>`, a: `rouge` },
+                options: `bleu ¤ rouge ¤ violet ¤ orange`,
+                explanation: `Les angles <strong style="color:#43A047;">vert</strong> et <strong style="color:#E53935;">rouge</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 261.2,136.1 L 236.7,115.5 A 32,32 0 0 0 233.2,151.6 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 167.5,188.0 L 192.0,208.6 A 32,32 0 0 0 195.5,172.5 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="113.3" y1="12.0" x2="388.0" y2="242.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="57.5" x2="286.7" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="274.2" x2="388.0" y2="65.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="261.2" cy="136.1" r="3" fill="#1A1A1A"/>
+<circle cx="167.5" cy="188.0" r="3" fill="#1A1A1A"/>
+<polygon points="137.9,32.6 124.1,28.9 131.8,19.7" fill="#1A1A1A"/>
+<polygon points="43.0,83.5 29.2,79.8 36.9,70.6" fill="#1A1A1A"/>
+<text x="362.1" y="244.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="278.8" y="268.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="24.5" y="256.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,89.9 L 175.6,109.1 A 32,32 0 0 0 150.0,57.9 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,165.2 L 224.4,146.0 A 32,32 0 0 0 250.0,197.2 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 150.0,89.9 L 150.0,57.9 A 32,32 0 0 0 124.4,70.6 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 150.0,89.9 L 124.4,70.6 A 32,32 0 0 0 150.0,121.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 250.0,165.2 L 275.6,184.5 A 32,32 0 0 0 250.0,133.2 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="250.0" y1="12.0" x2="250.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="150.0" y1="12.0" x2="150.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="46.7" y1="12.0" x2="388.0" y2="269.2" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.0" cy="165.2" r="3" fill="#1A1A1A"/>
+<circle cx="150.0" cy="89.9" r="3" fill="#1A1A1A"/>
+<polygon points="250.0,37.0 244.0,24.0 256.0,24.0" fill="#1A1A1A"/>
+<polygon points="150.0,197.0 144.0,184.0 156.0,184.0" fill="#1A1A1A"/>
+<text x="264.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="164.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="72.7" y="19.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#E53935;">rouge</strong> ?</p>`, a: `vert` },
+                options: `bleu ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#E53935;">rouge</strong> et <strong style="color:#43A047;">vert</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,89.9 L 175.6,109.1 A 32,32 0 0 0 150.0,57.9 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 250.0,165.2 L 224.4,146.0 A 32,32 0 0 0 250.0,197.2 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="250.0" y1="12.0" x2="250.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="150.0" y1="12.0" x2="150.0" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="46.7" y1="12.0" x2="388.0" y2="269.2" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="250.0" cy="165.2" r="3" fill="#1A1A1A"/>
+<circle cx="150.0" cy="89.9" r="3" fill="#1A1A1A"/>
+<polygon points="250.0,37.0 244.0,24.0 256.0,24.0" fill="#1A1A1A"/>
+<polygon points="150.0,197.0 144.0,184.0 156.0,184.0" fill="#1A1A1A"/>
+<text x="264.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="164.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="72.7" y="19.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 226.5,193.6 L 256.6,182.6 A 32,32 0 0 0 200.3,175.2 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 126.5,123.5 L 96.5,134.5 A 32,32 0 0 0 152.7,141.9 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 126.5,123.5 L 156.6,112.6 A 32,32 0 0 0 100.3,105.2 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 226.5,193.6 L 252.7,211.9 A 32,32 0 0 0 256.6,182.6 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 226.5,193.6 L 196.5,204.5 A 32,32 0 0 0 252.7,211.9 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="12.0" y1="165.2" x2="388.0" y2="28.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="271.6" x2="388.0" y2="134.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="361.4" y1="288.0" x2="12.0" y2="43.3" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="126.5" cy="123.5" r="3" fill="#1A1A1A"/>
+<circle cx="226.5" cy="193.6" r="3" fill="#1A1A1A"/>
+<polygon points="39.1,155.3 29.0,165.4 24.9,154.2" fill="#1A1A1A"/>
+<polygon points="63.9,252.7 53.8,262.8 49.7,251.5" fill="#1A1A1A"/>
+<text x="362.5" y="27.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="362.5" y="134.2" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="335.4" y="291.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#43A047;">vert</strong> ?</p>`, a: `bleu` },
+                options: `bleu ¤ rouge ¤ violet ¤ orange`,
+                explanation: `Les angles <strong style="color:#43A047;">vert</strong> et <strong style="color:#1E88E5;">bleu</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 226.5,193.6 L 256.6,182.6 A 32,32 0 0 0 200.3,175.2 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 126.5,123.5 L 96.5,134.5 A 32,32 0 0 0 152.7,141.9 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="12.0" y1="165.2" x2="388.0" y2="28.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="271.6" x2="388.0" y2="134.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="361.4" y1="288.0" x2="12.0" y2="43.3" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="126.5" cy="123.5" r="3" fill="#1A1A1A"/>
+<circle cx="226.5" cy="193.6" r="3" fill="#1A1A1A"/>
+<polygon points="39.1,155.3 29.0,165.4 24.9,154.2" fill="#1A1A1A"/>
+<polygon points="63.9,252.7 53.8,262.8 49.7,251.5" fill="#1A1A1A"/>
+<text x="362.5" y="27.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="362.5" y="134.2" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="335.4" y="291.8" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 160.1,200.0 L 179.0,174.1 A 32,32 0 0 0 128.1,200.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 232.8,100.0 L 214.0,125.9 A 32,32 0 0 0 264.8,100.0 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 160.1,200.0 L 192.1,200.0 A 32,32 0 0 0 179.0,174.1 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 232.8,100.0 L 264.8,100.0 A 32,32 0 0 0 251.6,74.1 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 232.8,100.0 L 251.6,74.1 A 32,32 0 0 0 200.8,100.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="388.0" y1="200.0" x2="12.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="100.0" x2="12.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="296.7" y1="12.0" x2="96.2" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="160.1" cy="200.0" r="3" fill="#1A1A1A"/>
+<circle cx="232.8" cy="100.0" r="3" fill="#1A1A1A"/>
+<polygon points="363.0,200.0 376.0,194.0 376.0,206.0" fill="#1A1A1A"/>
+<polygon points="363.0,100.0 376.0,94.0 376.0,106.0" fill="#1A1A1A"/>
+<text x="330.0" y="219.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="330.0" y="119.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="295.1" y="43.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#1E88E5;">bleu</strong> ?</p>`, a: `violet` },
+                options: `rouge ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#1E88E5;">bleu</strong> et <strong style="color:#8E24AA;">violet</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 160.1,200.0 L 179.0,174.1 A 32,32 0 0 0 128.1,200.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 232.8,100.0 L 214.0,125.9 A 32,32 0 0 0 264.8,100.0 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="388.0" y1="200.0" x2="12.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="100.0" x2="12.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="296.7" y1="12.0" x2="96.2" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="160.1" cy="200.0" r="3" fill="#1A1A1A"/>
+<circle cx="232.8" cy="100.0" r="3" fill="#1A1A1A"/>
+<polygon points="363.0,200.0 376.0,194.0 376.0,206.0" fill="#1A1A1A"/>
+<polygon points="363.0,100.0 376.0,94.0 376.0,106.0" fill="#1A1A1A"/>
+<text x="330.0" y="219.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="330.0" y="119.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="295.1" y="43.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 132.4,214.9 L 160.1,230.9 A 32,32 0 0 0 157.3,194.8 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 207.3,154.2 L 179.6,138.2 A 32,32 0 0 0 182.5,174.4 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 132.4,214.9 L 107.5,235.0 A 32,32 0 0 0 160.1,230.9 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 207.3,154.2 L 235.0,170.2 A 32,32 0 0 0 232.2,134.1 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 132.4,214.9 L 157.3,194.8 A 32,32 0 0 0 104.7,198.9 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="259.0" y1="288.0" x2="12.0" y2="145.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="258.5" x2="12.0" y2="41.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="383.0" y1="12.0" x2="42.1" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="154.6" x2="141.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="132.4" cy="214.9" r="3" fill="#1A1A1A"/>
+<circle cx="207.3" cy="154.2" r="3" fill="#1A1A1A"/>
+<polygon points="235.5,274.4 249.8,275.7 243.8,286.1" fill="#1A1A1A"/>
+<polygon points="341.2,231.5 355.4,232.8 349.4,243.2" fill="#1A1A1A"/>
+<polygon points="360.2,138.6 374.4,139.9 368.4,150.3" fill="#1A1A1A"/>
+<text x="201.8" y="276.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="24.1" y="69.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="374.7" y="41.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="153.0" y="40.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$, $(d_2)$ et $(d_3)$ sont parallèles. On s'intéresse aux angles formés par $(\\Delta)$ avec $(d_1)$ et $(d_2)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#E53935;">rouge</strong> ?</p>`, a: `orange` },
+                options: `bleu ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#E53935;">rouge</strong> et <strong style="color:#FB8C00;">orange</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 132.4,214.9 L 160.1,230.9 A 32,32 0 0 0 157.3,194.8 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 207.3,154.2 L 179.6,138.2 A 32,32 0 0 0 182.5,174.4 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<line x1="259.0" y1="288.0" x2="12.0" y2="145.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="258.5" x2="12.0" y2="41.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="383.0" y1="12.0" x2="42.1" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="154.6" x2="141.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="132.4" cy="214.9" r="3" fill="#1A1A1A"/>
+<circle cx="207.3" cy="154.2" r="3" fill="#1A1A1A"/>
+<polygon points="235.5,274.4 249.8,275.7 243.8,286.1" fill="#1A1A1A"/>
+<polygon points="341.2,231.5 355.4,232.8 349.4,243.2" fill="#1A1A1A"/>
+<polygon points="360.2,138.6 374.4,139.9 368.4,150.3" fill="#1A1A1A"/>
+<text x="201.8" y="276.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="24.1" y="69.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="374.7" y="41.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="153.0" y="40.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 148.2,200.0 L 165.6,173.2 A 32,32 0 0 0 116.2,200.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 213.1,100.0 L 195.7,126.8 A 32,32 0 0 0 245.1,100.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<path d="M 148.2,200.0 L 180.2,200.0 A 32,32 0 0 0 165.6,173.2 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 213.1,100.0 L 230.6,73.2 A 32,32 0 0 0 181.1,100.0 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 148.2,200.0 L 130.8,226.8 A 32,32 0 0 0 180.2,200.0 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="91.0" y1="288.0" x2="270.3" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="368.7" y1="288.0" x2="315.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="213.1" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="148.2" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="91.3" y="266.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="350.8" y="274.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#FB8C00;">orange</strong> ?</p>`, a: `vert` },
+                options: `bleu ¤ rouge ¤ violet ¤ vert`,
+                explanation: `Les angles <strong style="color:#FB8C00;">orange</strong> et <strong style="color:#43A047;">vert</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 148.2,200.0 L 165.6,173.2 A 32,32 0 0 0 116.2,200.0 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 213.1,100.0 L 195.7,126.8 A 32,32 0 0 0 245.1,100.0 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="12.0" y1="100.0" x2="388.0" y2="100.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="200.0" x2="388.0" y2="200.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="91.0" y1="288.0" x2="270.3" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="368.7" y1="288.0" x2="315.1" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="213.1" cy="100.0" r="3" fill="#1A1A1A"/>
+<circle cx="148.2" cy="200.0" r="3" fill="#1A1A1A"/>
+<polygon points="37.0,100.0 24.0,106.0 24.0,94.0" fill="#1A1A1A"/>
+<polygon points="37.0,200.0 24.0,206.0 24.0,194.0" fill="#1A1A1A"/>
+<text x="70.0" y="91.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="70.0" y="191.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="91.3" y="266.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="350.8" y="274.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 293.0,174.1 L 261.8,166.9 A 32,32 0 0 0 274.6,200.3 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 198.4,152.3 L 229.6,159.5 A 32,32 0 0 0 216.8,126.1 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 198.4,152.3 L 180.1,178.5 A 32,32 0 0 0 229.6,159.5 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 198.4,152.3 L 167.2,145.1 A 32,32 0 0 0 180.1,178.5 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 293.0,174.1 L 324.2,181.3 A 32,32 0 0 0 311.3,147.9 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="103.4" y1="288.0" x2="296.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="213.2" y1="288.0" x2="388.0" y2="38.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="196.0" x2="12.0" y2="109.2" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="261.6" x2="186.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="198.4" cy="152.3" r="3" fill="#1A1A1A"/>
+<circle cx="293.0" cy="174.1" r="3" fill="#1A1A1A"/>
+<polygon points="118.0,267.1 115.4,281.2 105.6,274.3" fill="#1A1A1A"/>
+<polygon points="226.1,269.6 223.6,283.7 213.7,276.8" fill="#1A1A1A"/>
+<polygon points="32.8,231.9 30.2,246.0 20.4,239.1" fill="#1A1A1A"/>
+<text x="125.2" y="237.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="235.0" y="237.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="363.4" y="209.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="162.7" y="27.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$, $(d_2)$ et $(d_3)$ sont parallèles. On s'intéresse aux angles formés par $(\\Delta)$ avec $(d_1)$ et $(d_2)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#FB8C00;">orange</strong> ?</p>`, a: `bleu` },
+                options: `bleu ¤ rouge ¤ violet ¤ vert`,
+                explanation: `Les angles <strong style="color:#FB8C00;">orange</strong> et <strong style="color:#1E88E5;">bleu</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 293.0,174.1 L 261.8,166.9 A 32,32 0 0 0 274.6,200.3 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 198.4,152.3 L 229.6,159.5 A 32,32 0 0 0 216.8,126.1 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<line x1="103.4" y1="288.0" x2="296.6" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="213.2" y1="288.0" x2="388.0" y2="38.4" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="196.0" x2="12.0" y2="109.2" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="261.6" x2="186.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="198.4" cy="152.3" r="3" fill="#1A1A1A"/>
+<circle cx="293.0" cy="174.1" r="3" fill="#1A1A1A"/>
+<polygon points="118.0,267.1 115.4,281.2 105.6,274.3" fill="#1A1A1A"/>
+<polygon points="226.1,269.6 223.6,283.7 213.7,276.8" fill="#1A1A1A"/>
+<polygon points="32.8,231.9 30.2,246.0 20.4,239.1" fill="#1A1A1A"/>
+<text x="125.2" y="237.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="235.0" y="237.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="363.4" y="209.7" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="162.7" y="27.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d3)</text>
+</svg>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,146.5 L 150.0,178.5 A 32,32 0 0 0 179.7,158.5 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 250.0,186.9 L 250.0,154.9 A 32,32 0 0 0 220.3,174.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<path d="M 250.0,186.9 L 220.3,174.9 A 32,32 0 0 0 250.0,218.9 Z" fill="#FB8C00" fill-opacity="0.75" stroke="#FB8C00" stroke-width="1"/>
+<path d="M 150.0,146.5 L 179.7,158.5 A 32,32 0 0 0 150.0,114.5 Z" fill="#E53935" fill-opacity="0.75" stroke="#E53935" stroke-width="1"/>
+<path d="M 150.0,146.5 L 150.0,114.5 A 32,32 0 0 0 120.3,134.5 Z" fill="#43A047" fill-opacity="0.75" stroke="#43A047" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="242.7" x2="12.0" y2="90.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="231.5" x2="12.0" y2="271.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="146.5" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="186.9" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,33.0 156.0,46.0 144.0,46.0" fill="#1A1A1A"/>
+<polygon points="250.0,73.0 256.0,86.0 244.0,86.0" fill="#1A1A1A"/>
+<text x="136.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="27.2" y="117.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="35.3" y="287.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ sont parallèles et coupées par la sécante $(\\Delta)$.<br>Quel est l'angle <strong>alterne-interne</strong> à l'angle <strong style="color:#1E88E5;">bleu</strong> ?</p>`, a: `violet` },
+                options: `rouge ¤ violet ¤ vert ¤ orange`,
+                explanation: `Les angles <strong style="color:#1E88E5;">bleu</strong> et <strong style="color:#8E24AA;">violet</strong> sont situés entre les deux droites parallèles et de part et d'autre de la sécante : ce sont des angles <strong>alternes-internes</strong>. Comme $(d_1) /\\!/ (d_2)$, ils ont la même mesure.<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<path d="M 150.0,146.5 L 150.0,178.5 A 32,32 0 0 0 179.7,158.5 Z" fill="#1E88E5" fill-opacity="0.75" stroke="#1E88E5" stroke-width="1"/>
+<path d="M 250.0,186.9 L 250.0,154.9 A 32,32 0 0 0 220.3,174.9 Z" fill="#8E24AA" fill-opacity="0.75" stroke="#8E24AA" stroke-width="1"/>
+<line x1="150.0" y1="288.0" x2="150.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="250.0" y1="288.0" x2="250.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="242.7" x2="12.0" y2="90.8" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="231.5" x2="12.0" y2="271.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="150.0" cy="146.5" r="3" fill="#1A1A1A"/>
+<circle cx="250.0" cy="186.9" r="3" fill="#1A1A1A"/>
+<polygon points="150.0,33.0 156.0,46.0 144.0,46.0" fill="#1A1A1A"/>
+<polygon points="250.0,73.0 256.0,86.0 244.0,86.0" fill="#1A1A1A"/>
+<text x="136.0" y="75.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="236.0" y="39.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="27.2" y="117.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+<text x="35.3" y="287.6" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ')</text>
+</svg>`
             }
         ],
 
@@ -1008,57 +1594,140 @@ const localQuestions_5eme_chapitre09 = {
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="200.0" y1="40.0" x2="80.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="200.0" y1="40.0" x2="320.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="80.0" y1="260.0" x2="320.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="140.0" y1="150.0" x2="260.0" y2="150.0" stroke="#2F7D3C" stroke-width="2.5" stroke-dasharray="7,5"/>
-<line x1="164.7" y1="92.1" x2="175.3" y2="97.9" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="104.7" y1="202.1" x2="115.3" y2="207.9" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="224.7" y1="97.9" x2="235.3" y2="92.1" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="284.7" y1="207.9" x2="295.3" y2="202.1" stroke="#1A1A1A" stroke-width="2"/>
-<circle cx="200.0" cy="40.0" r="3" fill="#1A1A1A"/>
-<circle cx="80.0" cy="260.0" r="3" fill="#1A1A1A"/>
-<circle cx="320.0" cy="260.0" r="3" fill="#1A1A1A"/>
-<circle cx="140.0" cy="150.0" r="3" fill="#1A1A1A"/>
-<circle cx="260.0" cy="150.0" r="3" fill="#1A1A1A"/>
-<text x="200.0" y="28.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
-<text x="64.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="334.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
-<text x="122.0" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">D</text>
-<text x="276.0" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">E</text>
-<path d="M 114.0,260.0 L 114.0,258.5 L 113.9,257.0 L 113.7,255.5 L 113.5,254.0 L 113.2,252.5 L 112.8,251.0 L 112.3,249.6 L 111.8,248.1 L 111.3,246.7 L 110.7,245.3 L 110.0,244.0 L 109.2,242.6 L 108.4,241.4 L 107.6,240.1 L 106.7,238.9 L 105.7,237.7 L 104.7,236.6 L 103.6,235.5 L 102.5,234.5 L 101.3,233.5 L 100.1,232.6 L 98.9,231.7 L 97.6,230.9 L 96.3,230.2" fill="none" stroke="#2E5C8A" stroke-width="2"/>
-<text x="124.7" y="233.4" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">55°</text>
-<path d="M 168.0,150.0 L 168.0,148.8 L 167.9,147.5 L 167.8,146.3 L 167.6,145.0 L 167.3,143.8 L 167.0,142.6 L 166.6,141.4 L 166.2,140.2 L 165.8,139.1 L 165.3,137.9 L 164.7,136.8 L 164.1,135.7 L 163.4,134.7 L 162.7,133.6 L 161.9,132.6 L 161.2,131.7 L 160.3,130.7 L 159.4,129.8 L 158.5,129.0 L 157.6,128.2 L 156.6,127.4 L 155.6,126.7 L 154.5,126.0 L 153.4,125.4" fill="none" stroke="#555555" stroke-width="2"/>
-</svg><p style="margin-top:8px;">$D$ et $E$ sont les milieux de $[AB]$ et $[AC]$ : $(DE)$ est donc la droite des milieux du triangle $ABC$, parallèle à $(BC)$. Sachant que l'angle $\\widehat{ABC}$ mesure $55°$, quelle est la mesure de l'angle $\\widehat{ADE}$ (marqué en gris), correspondant à $\\widehat{ABC}$ avec $(AB)$ comme sécante ?</p>`, a: `55°` },
-                options: `55° ¤ 125° ¤ 27,5° ¤ 90°`,
-                explanation: `$(DE)$ est parallèle à $(BC)$ (droite des milieux), et $(AB)$ joue le rôle de sécante. Les angles $\\widehat{ADE}$ et $\\widehat{ABC}$ sont correspondants : ils ont donc la même mesure, soit <strong>55°</strong>.`
+<line x1="12.0" y1="95.0" x2="388.0" y2="95.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="181.7" x2="388.0" y2="234.5" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="144.2" y1="288.0" x2="255.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="222.2" cy="95.0" r="3" fill="#1A1A1A"/>
+<circle cx="177.8" cy="205.0" r="3" fill="#1A1A1A"/>
+<path d="M 211.0,122.8 A 30,30 0 0 0 252.2,95.0" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="252.4" y="144.8" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">112°</text>
+<text x="212.7" y="85.9" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<path d="M 189.0,177.2 A 30,30 0 0 0 148.1,200.8" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="150.8" y="163.2" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">104°</text>
+<text x="186.3" y="224.7" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
+<text x="34.0" y="86.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="35.7" y="175.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="139.5" y="267.4" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Sur la figure, les deux angles alternes-internes mesurent $112°$ et $104°$. Les droites $(d_1)$ et $(d_2)$ sont-elles parallèles ?</p>`, a: `Non, car les angles alternes-internes ne sont pas égaux` },
+                options: `Non, car les angles alternes-internes ne sont pas égaux ¤ Oui, car ce sont des angles alternes-internes ¤ Oui, car les deux angles sont obtus ¤ On ne peut pas savoir`,
+                explanation: `Si $(d_1)$ et $(d_2)$ étaient parallèles, les angles alternes-internes seraient <strong>égaux</strong>. Or $112° \\neq 104°$ : les droites <strong>ne sont pas parallèles</strong>.`
             },
             {
                 quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
-<line x1="200.0" y1="40.0" x2="80.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="200.0" y1="40.0" x2="320.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="145.0" y1="288.0" x2="145.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="271.0" y1="288.0" x2="232.2" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="233.7" x2="12.0" y2="66.3" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="145.0" cy="125.5" r="3" fill="#1A1A1A"/>
+<circle cx="255.0" cy="174.5" r="3" fill="#1A1A1A"/>
+<path d="M 145.0,95.5 A 30,30 0 0 0 117.6,113.3" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="115.6" y="85.2" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">66°</text>
+<text x="154.3" y="144.8" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<path d="M 250.8,144.8 A 30,30 0 0 0 227.6,162.3" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="222.5" y="136.4" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">58°</text>
+<text x="265.2" y="193.1" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
+<text x="131.0" y="271.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="254.0" y="273.2" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="362.2" y="242.5" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Sur la figure, les deux angles correspondants mesurent $66°$ et $58°$. Les droites $(d_1)$ et $(d_2)$ sont-elles parallèles ?</p>`, a: `Non, car les angles correspondants ne sont pas égaux` },
+                options: `Non, car les angles correspondants ne sont pas égaux ¤ Oui, car ce sont des angles correspondants ¤ Oui, car les deux angles sont aigus ¤ On ne peut pas savoir`,
+                explanation: `Si $(d_1)$ et $(d_2)$ étaient parallèles, les angles correspondants seraient <strong>égaux</strong>. Or $66° \\neq 58°$ : les droites <strong>ne sont pas parallèles</strong>.`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<line x1="12.0" y1="23.0" x2="388.0" y2="159.9" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="12.0" y1="100.3" x2="312.3" y2="288.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="92.2" y1="288.0" x2="307.8" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="235.6" cy="104.4" r="3" fill="#1A1A1A"/>
+<circle cx="164.4" cy="195.6" r="3" fill="#1A1A1A"/>
+<path d="M 263.8,114.7 A 30,30 0 0 0 254.1,80.8" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="287.5" y="94.5" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">72°</text>
+<text x="219.3" y="114.1" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<path d="M 189.8,211.5 A 30,30 0 0 0 182.9,171.9" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="217.6" y="191.2" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">?</text>
+<text x="147.7" y="203.5" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
+<text x="37.5" y="22.4" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="38.1" y="105.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="94.7" y="267.0" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ ne sont pas parallèles. L'angle en $A$ mesure $72°$. Quelle est la mesure de l'angle correspondant en $B$ ?</p>`, a: `On ne peut pas savoir` },
+                options: `On ne peut pas savoir ¤ 72° ¤ 108° ¤ 36°`,
+                explanation: `Deux angles correspondants ne sont égaux que lorsque les droites sont <strong>parallèles</strong>. Ici $(d_1)$ et $(d_2)$ ne le sont pas : la mesure de l'angle en $B$ dépend de l'inclinaison de $(d_2)$, et rien dans l'énoncé ne permet de la connaître. <strong>On ne peut pas savoir.</strong>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<line x1="12.0" y1="195.0" x2="329.0" y2="12.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="129.5" y1="288.0" x2="388.0" y2="71.1" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="388.0" y1="245.8" x2="12.0" y2="54.2" stroke="#1A1A1A" stroke-width="2.5"/>
+<circle cx="141.6" cy="120.2" r="3" fill="#1A1A1A"/>
+<circle cx="258.4" cy="179.8" r="3" fill="#1A1A1A"/>
+<path d="M 115.6,135.2 A 30,30 0 0 0 168.3,133.8" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="143.0" y="179.2" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">123°</text>
+<text x="141.1" y="108.2" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<path d="M 281.4,160.5 A 30,30 0 0 0 231.7,166.2" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="252.3" y="131.1" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">?</text>
+<text x="260.4" y="201.7" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
+<text x="24.1" y="176.9" font-size="14" fill="#1A1A1A" text-anchor="middle">(d1)</text>
+<text x="137.3" y="268.1" font-size="14" fill="#1A1A1A" text-anchor="middle">(d2)</text>
+<text x="362.0" y="253.3" font-size="14" fill="#1A1A1A" text-anchor="middle">(Δ)</text>
+</svg><p style="margin-top:8px;">Les droites $(d_1)$ et $(d_2)$ ne sont pas parallèles. L'angle en $A$ mesure $123°$. Quelle est la mesure de l'angle alterne-interne en $B$ ?</p>`, a: `On ne peut pas savoir` },
+                options: `On ne peut pas savoir ¤ 123° ¤ 57° ¤ 61,5°`,
+                explanation: `Deux angles alternes-internes ne sont égaux que lorsque les droites sont <strong>parallèles</strong>. Ici $(d_1)$ et $(d_2)$ ne le sont pas : la mesure de l'angle en $B$ dépend de l'inclinaison de $(d_2)$, et rien dans l'énoncé ne permet de la connaître. <strong>On ne peut pas savoir.</strong>`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<line x1="187.3" y1="40.0" x2="80.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="187.3" y1="40.0" x2="320.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
 <line x1="80.0" y1="260.0" x2="320.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
-<line x1="140.0" y1="150.0" x2="260.0" y2="150.0" stroke="#2F7D3C" stroke-width="2.5" stroke-dasharray="7,5"/>
-<line x1="164.7" y1="92.1" x2="175.3" y2="97.9" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="104.7" y1="202.1" x2="115.3" y2="207.9" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="224.7" y1="97.9" x2="235.3" y2="92.1" stroke="#1A1A1A" stroke-width="2"/>
-<line x1="284.7" y1="207.9" x2="295.3" y2="202.1" stroke="#1A1A1A" stroke-width="2"/>
-<circle cx="200.0" cy="40.0" r="3" fill="#1A1A1A"/>
+<line x1="133.7" y1="150.0" x2="253.7" y2="150.0" stroke="#2F7D3C" stroke-width="2.5" stroke-dasharray="7,5"/>
+<line x1="165.9" y1="97.6" x2="155.1" y2="92.4" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="112.2" y1="207.6" x2="101.4" y2="202.4" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="225.6" y1="91.9" x2="215.3" y2="98.1" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="292.0" y1="201.9" x2="281.7" y2="208.1" stroke="#1A1A1A" stroke-width="2"/>
+<circle cx="187.3" cy="40.0" r="3" fill="#1A1A1A"/>
 <circle cx="80.0" cy="260.0" r="3" fill="#1A1A1A"/>
 <circle cx="320.0" cy="260.0" r="3" fill="#1A1A1A"/>
-<circle cx="140.0" cy="150.0" r="3" fill="#1A1A1A"/>
-<circle cx="260.0" cy="150.0" r="3" fill="#1A1A1A"/>
-<text x="200.0" y="28.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="133.7" cy="150.0" r="3" fill="#1A1A1A"/>
+<circle cx="253.7" cy="150.0" r="3" fill="#1A1A1A"/>
+<text x="187.3" y="28.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
 <text x="64.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
-<text x="334.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
-<text x="122.0" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">D</text>
-<text x="276.0" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">E</text>
-<path d="M 114.0,260.0 L 114.0,258.5 L 113.9,257.0 L 113.7,255.5 L 113.5,254.0 L 113.2,252.5 L 112.8,251.0 L 112.3,249.6 L 111.8,248.1 L 111.3,246.7 L 110.7,245.3 L 110.0,244.0 L 109.2,242.6 L 108.4,241.4 L 107.6,240.1 L 106.7,238.9 L 105.7,237.7 L 104.7,236.6 L 103.6,235.5 L 102.5,234.5 L 101.3,233.5 L 100.1,232.6 L 98.9,231.7 L 97.6,230.9 L 96.3,230.2" fill="none" stroke="#2E5C8A" stroke-width="2"/>
-<text x="124.7" y="233.4" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">55°</text>
-<path d="M 168.0,150.0 L 168.0,148.8 L 167.9,147.5 L 167.8,146.3 L 167.6,145.0 L 167.3,143.8 L 167.0,142.6 L 166.6,141.4 L 166.2,140.2 L 165.8,139.1 L 165.3,137.9 L 164.7,136.8 L 164.1,135.7 L 163.4,134.7 L 162.7,133.6 L 161.9,132.6 L 161.2,131.7 L 160.3,130.7 L 159.4,129.8 L 158.5,129.0 L 157.6,128.2 L 156.6,127.4 L 155.6,126.7 L 154.5,126.0 L 153.4,125.4" fill="none" stroke="#555555" stroke-width="2"/>
-</svg><p style="margin-top:8px;">Sur cette même figure, pourquoi peut-on affirmer que $(DE)$ et $(BC)$ sont parallèles ?</p>`, a: `Car D et E sont les milieux de [AB] et [AC] : (DE) est la droite des milieux du triangle` },
-                options: `Car D et E sont les milieux de [AB] et [AC] : (DE) est la droite des milieux du triangle ¤ Car AB = AC ¤ Car l'angle en A est droit ¤ Car (BC) est horizontale`,
-                explanation: `D'après le théorème de la droite des milieux : dans un triangle, la droite qui joint les milieux de deux côtés est <strong>parallèle</strong> au troisième côté. C'est exactement le cas ici avec $D$ (milieu de $[AB]$) et $E$ (milieu de $[AC]$).`
+<text x="336.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+<text x="115.7" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">D</text>
+<text x="271.7" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">E</text>
+<path d="M 114.0,260.0 A 34,34 0 0 0 94.9,229.4" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="125.8" y="236.4" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">64°</text>
+<path d="M 167.7,150.0 A 34,34 0 0 0 148.6,119.4" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="179.4" y="126.4" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">64°</text>
+</svg><p style="margin-top:8px;">Sur la figure, $D$ est le milieu de $[AB]$ et $E$ le milieu de $[AC]$. Les angles $\\widehat{ABC}$ et $\\widehat{ADE}$ mesurent chacun $64°$. Comment justifier, à l'aide de ces angles, que $(DE)$ et $(BC)$ sont parallèles ?</p>`, a: `Les angles correspondants sont égaux donc les droites sont parallèles` },
+                options: `Les angles correspondants sont égaux donc les droites sont parallèles ¤ Les angles alternes-internes sont égaux donc les droites sont parallèles ¤ Les angles correspondants sont égaux donc les droites sont perpendiculaires ¤ Les angles opposés par le sommet sont égaux donc les droites sont parallèles`,
+                explanation: `Les angles $\\widehat{ABC}$ et $\\widehat{ADE}$ sont situés du même côté de la sécante $(AB)$ et à la même position par rapport à $(BC)$ et $(DE)$ : ce sont des angles <strong>correspondants</strong>. Ils sont égaux ($64° = 64°$) donc, d'après le critère de parallélisme, <strong>les droites $(DE)$ et $(BC)$ sont parallèles</strong>.`
+            },
+            {
+                quiz: { q: `<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" style="max-width:320px; display:block; margin:8px auto; font-family:sans-serif;">
+<line x1="258.4" y1="40.0" x2="60.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="258.4" y1="40.0" x2="300.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="60.0" y1="260.0" x2="300.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="159.2" y1="150.0" x2="279.2" y2="150.0" stroke="#2F7D3C" stroke-width="2.5" stroke-dasharray="7,5"/>
+<line x1="159.2" y1="150.0" x2="300.0" y2="260.0" stroke="#1A1A1A" stroke-width="2.5"/>
+<line x1="213.3" y1="99.0" x2="204.4" y2="91.0" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="114.1" y1="209.0" x2="105.1" y2="201.0" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="274.7" y1="93.9" x2="262.9" y2="96.1" stroke="#1A1A1A" stroke-width="2"/>
+<line x1="295.5" y1="203.9" x2="283.7" y2="206.1" stroke="#1A1A1A" stroke-width="2"/>
+<circle cx="258.4" cy="40.0" r="3" fill="#1A1A1A"/>
+<circle cx="60.0" cy="260.0" r="3" fill="#1A1A1A"/>
+<circle cx="300.0" cy="260.0" r="3" fill="#1A1A1A"/>
+<circle cx="159.2" cy="150.0" r="3" fill="#1A1A1A"/>
+<circle cx="279.2" cy="150.0" r="3" fill="#1A1A1A"/>
+<text x="258.4" y="28.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">A</text>
+<text x="44.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">B</text>
+<text x="316.0" y="274.0" font-size="14" fill="#1A1A1A" text-anchor="middle" font-weight="bold">C</text>
+<text x="141.2" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">D</text>
+<text x="297.2" y="154.0" font-size="14" fill="#2F7D3C" text-anchor="middle" font-weight="bold">E</text>
+<path d="M 187.6,172.2 A 36,36 0 0 0 195.2,150.0" fill="none" stroke="#2E5C8A" stroke-width="2"/>
+<text x="217.8" y="175.2" font-size="14" fill="#2E5C8A" text-anchor="middle" font-weight="bold">38°</text>
+<path d="M 271.6,237.8 A 36,36 0 0 0 264.0,260.0" fill="none" stroke="#B5651D" stroke-width="2"/>
+<text x="241.4" y="244.8" font-size="14" fill="#B5651D" text-anchor="middle" font-weight="bold">38°</text>
+</svg><p style="margin-top:8px;">Sur la figure, $D$ est le milieu de $[AB]$ et $E$ le milieu de $[AC]$. Les angles $\\widehat{EDC}$ et $\\widehat{DCB}$ mesurent chacun $38°$. Comment justifier, à l'aide de ces angles, que $(DE)$ et $(BC)$ sont parallèles ?</p>`, a: `Les angles alternes-internes sont égaux donc les droites sont parallèles` },
+                options: `Les angles alternes-internes sont égaux donc les droites sont parallèles ¤ Les angles correspondants sont égaux donc les droites sont parallèles ¤ Les angles alternes-internes sont égaux donc les droites sont perpendiculaires ¤ Les angles adjacents sont égaux donc les droites sont parallèles`,
+                explanation: `Les angles $\\widehat{EDC}$ et $\\widehat{DCB}$ sont situés entre les droites $(DE)$ et $(BC)$ et de part et d'autre de la sécante $(DC)$ : ce sont des angles <strong>alternes-internes</strong>. Ils sont égaux ($38° = 38°$) donc, d'après le critère de parallélisme, <strong>les droites $(DE)$ et $(BC)$ sont parallèles</strong>.`
             }
         ]
 };
