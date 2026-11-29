@@ -273,11 +273,11 @@ var chapterData_5eme_1 = {
                                     </div>
                                     <p>Exemple : $17 = 3 \\times 5 + 2$. Ici le dividende est $17$, le diviseur est $3$, le quotient est $5$ et le reste est $2$ (on vérifie bien que $2 < 3$).</p>
                                     <div class="method-box">
-                                        <span class="method-badge">🚀 Méthode</span> Un club compte 147 élèves répartis par équipes de 16 pour un concours. Combien d'équipes complètes peut-on constituer ? Combien manquerait-il d'élèves pour la dernière équipe ?
+                                        <span class="method-badge">🚀 Méthode</span> Un club compte 17 élèves répartis par équipes de 3 pour un concours. Combien d'équipes complètes peut-on constituer ? Combien manquerait-il d'élèves pour la dernière équipe ?
                                         <ul>
-                                            <li>On effectue la division euclidienne de $147$ par $16$ : $147 = 16 \\times 9 + 3$.</li>
-                                            <li>On peut donc constituer $9$ équipes complètes.</li>
-                                            <li>Il reste $3$ élèves, il en manquerait $16 - 3 = 13$ pour former une $10^{\\text{e}}$ équipe complète.</li>
+                                            <li>On effectue la division euclidienne de $17$ par $3$ : $17 = 3 \\times 5 + 2$.</li>
+                                            <li>On peut donc constituer $5$ équipes complètes.</li>
+                                            <li>Il reste $2$ élèves, il en manquerait $3 - 2 = 1$ pour former une $6^{\\text{e}}$ équipe complète.</li>
                                         </ul>
                                     </div>
                                     <button class="btn-check-understanding"
